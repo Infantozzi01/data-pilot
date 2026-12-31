@@ -1,0 +1,11 @@
+order_id,order_date,customer_id,city,category,quantity,unit_price,status
+1001,2025-01-05,C001,São Paulo,Eletrônicos,1,2500.0,concluido
+1002,2025-01-12,C002,Rio de Janeiro,Móveis,2,450.0,Concluído
+1003,2025-01-18,C003,Belo Horizonte,Eletrônicos,1,1200.0,cancelado
+1004,2025-02-02,C001,São Paulo,Escritório,5,80.0,concluído
+1005,2025-02-14,C004,Curitiba,Móveis,1,1800.0,CONCLUIDO
+1006,2025-03-03,C005,Porto Alegre,Eletrônicos,2,900.0,concluido
+1007,2025-03-19,C002,Rio de Janeiro,Escritório,3,120.0,concluido
+1008,2025-04-08,C006,São Paulo,Móveis,1,2200.0,concluido
+1009,2025-04-21,C007,Salvador,Eletrônicos,1,1500.0,cancelado
+1010,2025-05-10,C004,Curitiba,Escritório,4,95.0,concluido
